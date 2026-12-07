@@ -27,6 +27,11 @@ html[lang="en"] .compare-grid{display:grid;grid-template-columns:repeat(2,minmax
 html[lang="en"] .translation{display:block;width:100%;height:auto;background:#fff;box-shadow:inset 1px 0 var(--line);user-select:text}
 .compare-scroll:focus-visible{outline:3px solid #ffb700;outline-offset:-3px}
 @media(max-width:746px){html[lang="en"] .compare-hint{display:block;margin:0;padding:9px 14px;border-bottom:1px solid var(--line);font-size:12px;color:#505761}}
+.top .lang{
+  display:inline-flex;align-items:center;justify-content:center;flex:none;gap:6px;
+  box-sizing:border-box;inline-size:12.5em;min-block-size:36px;padding:8px 10px;white-space:nowrap;
+}
+.lang-icon{width:1.15em;height:1.15em;flex:none}
 .actions .button{
   min-height:58px;border:2px solid transparent;border-radius:999px;padding:12px 20px;
   font-size:clamp(15px,1.45vw,21px);font-weight:700;line-height:1.15;white-space:nowrap;
@@ -43,13 +48,13 @@ html[lang="en"] .translation{display:block;width:100%;height:auto;background:#ff
 </style></head>
 <body id="top">
 <header class="hero"><div class="wrap">
-<div class="top"><span>ALAN YANG / SELECTED WORKS</span><button class="lang" id="language" type="button" aria-label="Change language">简体中文 / EN</button></div>
+<div class="top"><span>ALAN YANG / SELECTED WORKS</span><button class="lang" id="language" type="button"><svg class="lang-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg><span class="en-only" lang="zh-CN">切换成中文</span><span class="cn-only" lang="en">Switch to English</span></button></div>
 <div class="eyebrow">PORTFOLIO & CV / 2026</div>
 <h1>PORTFOLIO.</h1>
 <h2>Alan Yang <span class="zh">楊建霖</span></h2>
 <div class="role"><span class="en-only">Senior Brand Visual Designer / Design Lead<br>Brand Strategy & AI Applications · Graphic Design · Packaging Design</span><span class="cn-only">资深品牌视觉设计师 / Design Lead<br>品牌策略与AI视觉应用 · 平面设计 · 包装设计</span></div>
 <div class="actions"><a class="button" href="#preview"><span class="en-only">VIEW ONLINE ↘</span><span class="cn-only">在线预览 ↘</span></a><a class="button portfolio-jump" href="#p03"><span class="en-only">MY PORTFOLIO ↘</span><span class="cn-only">我的作品集 ↘</span></a><a class="button secondary" href="../portfolio.pdf" download="AlanYang-Portfolio-CV.pdf"><span class="en-only">DOWNLOAD PDF ↓</span><span class="cn-only">下载PDF ↓</span></a></div>
-<div class="note"><span class="en-only">Switch to EN to view the portfolio with its English translation alongside the original. Preview images have been compressed for smoother browsing. For the best visual quality, download the original high-resolution PDF. The portfolio section of the PDF is currently in Simplified Chinese.</span><span class="cn-only">将网页语言切换到 EN，可查看作品集部分的中英对照。预览图片已适度压缩，建议下载原始高清 PDF，以获得更佳的观看效果。高清 PDF 中的作品集部分目前仍是简体中文。</span></div>
+<div class="note"><span class="en-only">The portfolio section of the PDF is currently mainly in Simplified Chinese. A bilingual Chinese-English version is available in the English online preview.<br><br>Preview images have been compressed for smoother browsing. For the best visual quality, download the original high-resolution PDF.</span><span class="cn-only">PDF中的作品集部分目前以简体中文为主，点击右上角「Switch to English」切换至英文版本即可在线查看中英对照内容。<br><br>预览图片已适度压缩，建议下载原始高清PDF，以获得更佳的观看效果。</span></div>
 <section class="contact" aria-labelledby="contact-heading">
   <h3 id="contact-heading"><span class="en-only">LET'S CONNECT</span><span class="cn-only">联系方式</span></h3>
   <dl>
